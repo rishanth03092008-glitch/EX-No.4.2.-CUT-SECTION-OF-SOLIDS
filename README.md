@@ -31,8 +31,7 @@ Step 2:
 <img width="682" height="696" alt="Screenshot 2026-12-04 010304" src="https://github.com/user-attachments/assets/9e16c2bd-ee73-434c-b642-6b363a0bdc6a" />
 <img width="946" height="662" alt="Screenshot 2026-12-04 004748" src="https://github.com/user-attachments/assets/6576c186-e120-4e64-b345-69d587baf245" />
 
-## RESULT:
-Thus, 3D model is created from orthographic projection.
+
 
 
 ## RESULT:
