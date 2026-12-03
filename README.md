@@ -1,5 +1,5 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+## DATE: 09/10/2026
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -11,37 +11,28 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+Step 1:
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+*draw a construction counter line along the y axis
+* Draw a line for 1.366 aling the x axis
+* Then again go towards the y axis but at a certain angle.
+* Now along the y axis draw a line 1.501
+* draw two circles for radius 2.261 and 2.113.the gap between the two circles should be around 0.148
+* connect all the lines and circles.Now the cut the unwanted parts using trim option.
+<img width="777" height="681" alt="Screenshot 2026-12-01 221959" src="https://github.com/user-attachments/assets/09f1b511-2a04-4547-b01a-70eed66dbcf0" />
+Step 2:
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
-
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
-
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
-
-## INPUT:
-
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
+* In the create section click on revolve.
+* It will rotate the cup to a complete structure
+* and thus the structure is constructed.
 
 ## OUTPUT:
+<img width="682" height="696" alt="Screenshot 2026-12-04 010304" src="https://github.com/user-attachments/assets/9e16c2bd-ee73-434c-b642-6b363a0bdc6a" />
+<img width="946" height="662" alt="Screenshot 2026-12-04 004748" src="https://github.com/user-attachments/assets/6576c186-e120-4e64-b345-69d587baf245" />
+
+## RESULT:
+Thus, 3D model is created from orthographic projection.
 
 
 ## RESULT:
